@@ -1,0 +1,235 @@
+{
+  "type": "FeatureCollection",
+  "name": "RumahSakit_BandarLampung_Fixed",
+  "metadata": "Data diperbarui dengan Telepon dan Foto.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 1,
+        "Nama": "Rumah Sakit Advent Bandar Lampung",
+        "Alamat": "Jalan ZA Pagar Alam 1, Segala Mider, Tanjungkarang Barat, Bandar Lampung",
+        "Kapasitas": "± 180 TT",
+        "Jenis": "RS Umum Tipe C",
+        "Telepon": "(0721) 703459",
+        "Foto": "rs_advent.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2624086,
+          -5.3921606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 2,
+        "Nama": "Rumah Sakit Urip Sumoharjo",
+        "Alamat": "Jl. Urip Sumoharjo No. 88, Gunung Sulah, Way Halim, Bandar Lampung",
+        "Kapasitas": "± 565 TT",
+        "Jenis": "RS Umum Tipe B",
+        "Telepon": "(0721) 771322",
+        "Foto": "rs_urip_sumoharjo.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.276357,
+          -5.3920296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 3,
+        "Nama": "RSIA Puri Betik Hati",
+        "Alamat": "Jl. Wolter Monginsidi, Pengajaran, Teluk Betung Utara, Bandar Lampung",
+        "Kapasitas": "± 50 TT",
+        "Jenis": "RSIA Tipe C",
+        "Telepon": "(0721) 787799",
+        "Foto": "rsia_puri_betik_hati.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2658562,
+          -5.3940559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 4,
+        "Nama": "RSUD Dr. H. Abdul Moeloek",
+        "Alamat": "Jl. Dr. Rivai No.6, Penengahan, Kedaton, Bandar Lampung",
+        "Kapasitas": "± 625 TT",
+        "Jenis": "RSUD Tipe A",
+        "Telepon": "(0721) 703312",
+        "Foto": "rsud_abdul_moeloek.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2580937,
+          -5.4024767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 5,
+        "Nama": "Rumah Sakit Graha Husada",
+        "Alamat": "Jl. Gajah Mada No. 6, Tanjung Agung Raya, Kedamaian, Bandar Lampung",
+        "Kapasitas": "± 52 TT",
+        "Jenis": "RS Umum Tipe D",
+        "Telepon": "(0721) 240000",
+        "Foto": "rs_graha_husada.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.267747,
+          -5.4134743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 6,
+        "Nama": "RSIA Belleza Kedaton",
+        "Alamat": "Jl. Teuku Umar No. 48, Kedaton, Bandar Lampung",
+        "Kapasitas": "± 119 TT",
+        "Jenis": "RS Umum Tipe C",
+        "Telepon": "(0721) 773333",
+        "Foto": "rsia_belleza.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2582115,
+          -5.380591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 7,
+        "Nama": "Rumah Sakit Bumi Waras",
+        "Alamat": "Jl. Wolter Monginsidi No. 235, Teluk Betung Utara, Bandar Lampung",
+        "Kapasitas": "± 184 TT",
+        "Jenis": "RS Umum Tipe C",
+        "Telepon": "(0721) 806684",
+        "Foto": "rs_bumi_waras.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2511396,
+          -5.4251808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 8,
+        "Nama": "RS Tingkat IV DKT Bandar Lampung",
+        "Alamat": "Jl. Dr. Rivai, Penengahan, Kedaton, Bandar Lampung",
+        "Kapasitas": "± 21 TT",
+        "Jenis": "RS TNI AD Tipe D",
+        "Telepon": "(0721) 703574",
+        "Foto": "rs_dkt.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2583122,
+          -5.4014751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 9,
+        "Nama": "RS Bhayangkara Polda Lampung",
+        "Alamat": "Jl. Pramuka No.88, Rajabasa, Bandar Lampung",
+        "Kapasitas": "± 42 TT",
+        "Jenis": "RS POLRI Tipe D",
+        "Telepon": "(0721) 706402",
+        "Foto": "rs_bhayangkara.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2246806,
+          -5.3741781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 10,
+        "Nama": "RS Bhayangkara (Gedung B)",
+        "Alamat": "Rajabasa, Bandar Lampung",
+        "Kapasitas": "± 42 TT",
+        "Jenis": "RS POLRI Tipe D",
+        "Telepon": "(0721) 706402",
+        "Foto": "rs_bhayangkara.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2243477,
+          -5.374479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 11,
+        "Nama": "Rumah Sakit Immanuel",
+        "Alamat": "Jl. Soekarno-Hatta No.1, Kedaton, Bandar Lampung",
+        "Kapasitas": "± 42 TT",
+        "Jenis": "RS Umum Tipe D",
+        "Telepon": "(0721) 704900",
+        "Foto": "rs_immanuel.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2878587,
+          -5.3857061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": 12,
+        "Nama": "RS Pertamina - Bintang Amin",
+        "Alamat": "Jl. ZA Pagar Alam No. 1, Kedaton, Bandar Lampung",
+        "Kapasitas": "± 52 TT",
+        "Jenis": "RS Umum Tipe D",
+        "Telepon": "(0721) 273601",
+        "Foto": "rs_bintang_amin.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2196774,
+          -5.378
+        ]
+      }
+    }
+  ]
+}
